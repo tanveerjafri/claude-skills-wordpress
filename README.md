@@ -1,6 +1,6 @@
 # Claude skills for WordPress and WooCommerce
 
-Six [Agent Skills](https://docs.claude.com/en/docs/agents-and-tools/agent-skills/overview) that teach Claude how experienced WordPress developers work. Install them once and Claude Code (or any Claude app that supports skills) uses the right one automatically when the task fits.
+Six Agent Skills that teach Claude how experienced WordPress developers work. Install them once and Claude Code (or any Claude app that supports skills) uses the right one automatically when the task fits.
 
 They come from 8 years and more than 400 WordPress and WooCommerce projects: the mistakes that keep showing up in client code, plugin reviews and slow sites, written down as checklists Claude can follow.
 
